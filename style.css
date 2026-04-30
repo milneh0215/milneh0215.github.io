@@ -96,10 +96,11 @@ section {
 
 #about {
   background-color: white;
-  padding: 100px 0;
+  padding: 0px 0;
   text-align: center;
 }
 
+#about img{width: 100%;}
 /* 프로젝트 섹션 */
 .gallery {
   max-width:1200px;
